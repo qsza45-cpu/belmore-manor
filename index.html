@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>주인님은 오늘도 외출 금지</title>
+<meta name="description" content="저택을 물려받은 첫날, 집사들이 현관문을 잠갔다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@200..500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body class="outside">
+<div id="peek"></div>
+<main id="cor" inert>
+ <h1><img src="assets/title.webp" alt="주인님은 오늘도 외출 금지"></h1>
+ <p id="tip">어느 문이 어디로 이어지는지는 아무도 알려 주지 않는다.</p>
+ <nav id="doors" aria-label="저택의 문들"></nav>
+ <div id="foot"><button id="mix">문 섞기</button><button id="tohall">중앙홀로</button><a class="red" id="go" hidden>크랙에서 시작하기</a></div>
+ <i id="glow"></i>
+</main>
+
+<div id="front"><i class="side"></i><div id="stage">
+ <button id="knob" aria-label="저택 현관문 열기"><span class="leaf l"></span><span class="leaf r"></span><i class="lit"></i>
+  <img class="kh" src="assets/em_key.webp" alt="" draggable="false"></button>
+ <img id="arch" src="assets/entrance.webp" alt="" draggable="false"><p id="hint">문을 두드리세요</p></div><i class="side"></i></div>
+
+<div id="hall" role="dialog" aria-modal="true" aria-label="중앙홀" hidden><div id="bg"></div><i class="fl a"></i><i class="fl b"></i><i class="fl c"></i>
+ <div class="sheet"><h2>중앙홀</h2><nav class="tabs" role="tablist"></nav><div class="body" role="tabpanel"></div><div class="mv"><button class="shut">복도로 돌아가기</button><button id="out">외출하기</button></div></div>
+ <button id="env" hidden><img src="assets/em_letter.webp" alt=""><span>문틈에 무언가 있다</span></button></div>
+<div id="room" role="dialog" aria-modal="true" aria-label="집사의 방" hidden><div id="way"><div id="pw"><img id="pic" alt=""><p id="cap"></p></div></div>
+ <div id="txt"><p class="who"></p><h2></h2><p class="line"></p><nav class="tabs" role="tablist"></nav><div class="body" role="tabpanel"></div><p class="after"></p>
+ <div class="mv"><button class="shut">복도로 돌아가기</button><button class="any">아무 문이나 열기</button></div></div></div>
+<div id="scene" role="dialog" aria-modal="true" aria-label="저택의 방" hidden><div class="sbg"></div><figure class="sp"><img alt=""></figure><div class="sheet"><h2></h2><div class="body"></div><button class="look">더 살펴본다</button><p class="clue" hidden></p><div class="mv"><button class="shut">복도로 돌아가기</button><button class="any">아무 문이나 열기</button></div></div></div>
+<div id="stop" role="dialog" aria-modal="true" aria-label="외출하기" hidden><div class="face"></div><div class="talk"></div></div>
+<div id="letter" role="dialog" aria-modal="true" aria-label="검은 편지" hidden><div class="paper"></div></div>
+<canvas id="dust"></canvas><button id="snd" aria-pressed="true">소리 끄기</button>
+<audio id="bgm" loop preload="auto" src="assets/bgm.mp3"></audio><audio id="s_door" preload="auto" src="assets/door.mp3"></audio><audio id="s_key" preload="auto" src="assets/key.mp3"></audio><audio id="s_knock" preload="auto" src="assets/knock.mp3"></audio>
+<script src="pics.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
